@@ -1,0 +1,22 @@
+{
+  "autoViewStatus": true,
+  "autoReactStatus": true,
+  "statusReactEmoji": "❤️",
+  "statusReactEmojis": [
+    "❤️",
+    "🔥",
+    "👍",
+    "😍",
+    "💯"
+  ],
+  "statusViewDelayMs": 1500,
+  "newsGroupJid": "120363433121327213@g.us",
+  "newsAutoEnabled": true,
+  "tiktokGroupJid": "",
+  "botPresence": "unavailable",
+  "presenceAutoExpire": true,
+  "presenceExpireMs": 30000,
+  "presenceTypingMs": 5000,
+  "viewOnceCapture": true,
+  "viewOnceForwardTo": "owner"
+}
