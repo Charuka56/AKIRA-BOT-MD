@@ -3,6 +3,9 @@
     "@distube/ytdl-core": "^5.2.3",
     "@hapi/boom": "^10.0.1",
     "@whiskeysockets/baileys": "^7.2.3",
+    "axios": "^1.7.0",
+    "truffle-tiktok-video-downloader": "^1.0.0",
+    "cheerio": "^1.0.0",
     "link-preview-js": "^4.0.4",
     "qrcode-terminal": "^0.12.0",
     "sharp": "^0.35.6"
